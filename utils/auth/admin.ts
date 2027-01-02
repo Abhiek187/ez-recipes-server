@@ -1,4 +1,3 @@
-// Need to enable allowSyntheticDefaultImports
 import { cert } from "firebase-admin";
 import { initializeApp } from "firebase-admin/app";
 import { DecodedIdToken, getAuth, UserRecord } from "firebase-admin/auth";
